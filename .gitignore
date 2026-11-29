@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Raw and processed datasets
+data/*
+!data/README.md
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+
+# Large experimental outputs
+results/predictions/
+results/attribution/
+results/logs/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
